@@ -46,4 +46,21 @@ public class Empleado {
 
     public Empleado() {
     }
+
+    public void mostrarInformacion() {
+
+        System.out.println("Nombre: " + nombre);
+        System.out.println("Puesto: " + puesto);
+        System.out.println("Departamento: " + departamento);
+        System.out.println("ID: " + id);
+
+    }
+
+    public void realizarActividad() {
+
+        System.out.println(
+                nombre + " realiza actividades generales dentro de la organización."
+        );
+
+    }
 }

@@ -59,5 +59,48 @@ public class Main {
         System.out.println("===== INCIDENTE RELACIONADO =====");
         System.out.println(accion1.getIncidente().getDescripcion());
         System.out.println(accion1.getIncidente().getEmpleado().getNombre());
+        System.out.println();
+
+        System.out.println("===== SUPERVISOR EHS =====");
+
+        SupervisorEHS supervisor = new SupervisorEHS(
+                "Mariana Cruz",
+                "Supervisora EHS",
+                "Seguridad Industrial",
+                2,
+                8,
+                "Alta"
+        );
+
+        supervisor.mostrarInformacion();
+        supervisor.realizarActividad();
+        supervisor.realizarAuditoria();
+
+        System.out.println();
+
+        System.out.println("===== TÉCNICO EHS =====");
+
+        TecnicoEHS tecnico = new TecnicoEHS(
+                "Carlos Ramírez",
+                "Técnico EHS",
+                "Seguridad Industrial",
+                3,
+                "Prevención de riesgos",
+                true
+        );
+
+        tecnico.mostrarInformacion();
+        tecnico.realizarActividad();
+        tecnico.inspeccionarArea();
+
+        System.out.println();
+
+        System.out.println("===== PRUEBA DE HERENCIA =====");
+
+        Empleado empleadoSupervisor = supervisor;
+        Empleado empleadoTecnico = tecnico;
+
+        empleadoSupervisor.realizarActividad();
+        empleadoTecnico.realizarActividad();
     }
 }
